@@ -1,19 +1,38 @@
 # Classes and Objects in Python: Calculate the Area of a Circle
 
 ## 🎯 Aim
-To write a Python program that calculates the **area of a circle** based on the radius provided by the user. This program uses a class named `cse` and a method `mech` to perform the calculation.
+To write a Python program using a class and object to calculate the area of a circle from the radius entered by the user.
 
 ## 🧠 Algorithm
-1. **Get user input**: Take the radius of the circle as input from the user.
-2. **Define the class**: Create a class named `cse`.
-3. **Define the method**: Inside the class, define the method `mech` to calculate the area of the circle using the formula:  
-   Area = pi *r^2 
-4. **Execute the program**: Create an object of the class and call the method with the radius value.
+1. Import the `math` module to use the value of pi.
+2. Define a class named `cse`.
+3. Inside the class, define a method named `mech` that accepts the radius.
+4. Calculate the area using the formula: `Area = π × radius × radius`.
+5. Create an object of the class.
+6. Get the radius from the user, call the method, and display the area.
 
 ## 🧾 Program
+```python
+import math
 
-Add code here
+class cse:
+    def mech(self, radius):
+        area = math.pi * radius * radius
+        return area
+
+obj = cse()
+
+radius = float(input("Enter the radius of the circle: "))
+area = obj.mech(radius)
+
+print("Area of the circle:", round(area, 2))
+```
 
 ## Output
+```text
+Enter the radius of the circle: 5
+Area of the circle: 78.54
+```
 
 ## Result
+Thus, the Python program to calculate the area of a circle using a class, object, and method was executed successfully.
